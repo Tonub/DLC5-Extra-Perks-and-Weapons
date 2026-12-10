@@ -1,6 +1,8 @@
 >game,T6
 >name,mod_patch
 
+ignore,ignore_camo
+
 include,clientscripts
 include,scripts
 
