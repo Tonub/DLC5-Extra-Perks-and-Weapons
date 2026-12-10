@@ -1,0 +1,27 @@
+// Perk Machine Models (Off & On) & Machine Light FX
+xmodel,p6_zm_vending_vultureaid
+xmodel,p6_zm_vending_vultureaid_on
+fx,misc/fx_zombie_cola_jugg_on
+
+// Perk Bottle Weapon, Viewmodel & Drinking Animations
+weapon,zombie_perk_bottle_vulture
+xanim,viewmodel_zombie_perksacola_idle
+xanim,viewmodel_zombie_perksacola_lower
+xanim,viewmodel_zombie_perksacola_drink
+xanim,p_zombie_perkacola_drink
+
+// HUD Icon, Stink Cloud Meter & Screen Vignette Filter
+material,specialty_vulture_zombies
+material,zm_hud_stink_ani_black
+material,zm_hud_stink_ani_green
+material,zm_hud_stink_perk_glow
+material,generic_filter_zombie_perk_vulture
+
+// Vulture Aid Drop Models (Points & Ammo Packets) & Drop/Stink FX
+xmodel,p6_zm_perk_vulture_points
+xmodel,p6_zm_perk_vulture_ammo
+fx,maps/zombie/fx_zm_vulture_perk_stink
+fx,maps/zombie/fx_zm_vulture_perk_stink_trail
+fx,misc/fx_zombie_powerup_vulture
+fx,misc/fx_zombie_powerup_grab
+fx,misc/fx_zombie_eye_vulture

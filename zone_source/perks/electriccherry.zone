@@ -1,0 +1,36 @@
+// Perk Machine Models (Off & On) & Machine Light FX
+xmodel,p6_zm_vending_electric_cherry_off
+xmodel,p6_zm_vending_electric_cherry_on
+fx,misc/fx_zombie_cola_jugg_on
+
+techniqueset,mc_sw4_3d_phong_emissive_q0751958
+
+// Perk Bottle Weapon, Viewmodel & Drinking Animations
+weapon,zombie_perk_bottle_cherry
+xanim,viewmodel_zombie_perksacola_idle
+xanim,viewmodel_zombie_perksacola_lower
+xanim,viewmodel_zombie_perksacola_drink
+xanim,p_zombie_perkacola_drink
+
+// HUD Icon & Shader
+material,specialty_electric_cherry_zombie
+
+// Electric Cherry Reload & Downed Shockwave FX
+fx,maps/zombie_alcatraz/fx_alcatraz_electric_cherry_trail
+fx,maps/zombie_alcatraz/fx_alcatraz_electric_cherry_down
+fx,maps/zombie_alcatraz/fx_alcatraz_electric_cherry_player
+fx,maps/zombie_alcatraz/fx_alcatraz_electric_cherry_sm
+fx,maps/zombie_alcatraz/fx_alcatraz_electric_cherry_lg
+
+// Tesla / Player Electric Arc FX (Played on shocked zombies & player)
+fx,maps/zombie/fx_zombie_tesla_shock
+fx,maps/zombie/fx_zombie_tesla_shock_secondary
+fx,maps/zombie/fx_zombie_tesla_shock_ground
+fx,electrical/fx_elec_player_md
+fx,electrical/fx_elec_player_sm
+fx,electrical/fx_elec_player_torso
+
+// Vision File
+rawfile,vision/zm_electric_cherry.vision
+
+localize,ZM_PRISON_PERK_CHERRY
